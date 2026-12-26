@@ -2,6 +2,8 @@
 
 Windows 11 style clipboard history for Ubuntu 24.04 (GNOME 46), as a GNOME Shell extension.
 
+<img src="docs/screenshot.png" width="790" alt="The clipboard panel open over a text editor, listing a link, an image, a message and a pinned address">
+
 - **Win+V** opens the history at the mouse pointer. Click an entry, or use ↑/↓ and Enter, to paste it.
 - Text and images are recorded, including screenshots.
 - Each entry has delete and pin buttons. **Clear all** removes everything that isn't pinned.
