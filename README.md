@@ -32,3 +32,7 @@ Windows 11 style clipboard history for Ubuntu 24.04 (GNOME 46), as a GNOME Shell
     gjs -m tests/store.test.js       # history logic
     tests/e2e/run.sh ui              # full run in a separate headless GNOME Shell
     tests/e2e/run.sh stress          # many quick copies
+
+## License
+
+[MIT](LICENSE)
