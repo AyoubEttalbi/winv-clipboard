@@ -1,5 +1,6 @@
 // The popup that opens on Win+V.
 import Clutter from 'gi://Clutter';
+import GdkPixbuf from 'gi://GdkPixbuf';
 import Gio from 'gi://Gio';
 import Pango from 'gi://Pango';
 import Shell from 'gi://Shell';
@@ -205,9 +206,19 @@ export class ClipboardPanel {
             x_align: Clutter.ActorAlign.START,
             y_align: Clutter.ActorAlign.CENTER,
         });
+        const [format, width, height] = GdkPixbuf.Pixbuf.get_file_info(item.path);
+        if (!format) { // no loader for this image type, but it can still be pasted
+            bin.child = new St.Icon({icon_name: 'image-x-generic-symbolic', icon_size: 48});
+            return bin;
+        }
+        // Size the thumbnail here: left to the layout, it gets stretched.
+        const fit = Math.min(THUMB_WIDTH / width, THUMB_HEIGHT / height, 1);
+        const thumbWidth = Math.max(1, Math.round(width * fit));
+        const thumbHeight = Math.max(1, Math.round(height * fit));
         const {scaleFactor} = St.ThemeContext.get_for_stage(global.stage);
         bin.child = St.TextureCache.get_default().load_file_async(
-            Gio.File.new_for_path(item.path), THUMB_WIDTH, THUMB_HEIGHT, scaleFactor, 1);
+            Gio.File.new_for_path(item.path), thumbWidth, thumbHeight, scaleFactor, 1);
+        bin.child.set_size(thumbWidth * scaleFactor, thumbHeight * scaleFactor);
         return bin;
     }
 

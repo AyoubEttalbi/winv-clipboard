@@ -19,7 +19,6 @@
 .winv-clear:hover, .winv-clear:focus { background-color: #454545; }
 .winv-list { spacing: 6px; padding: 4px 14px 14px 14px; }
 .winv-card {
-    min-height: 64px;
     padding: 8px 6px 8px 12px;
     border-radius: 6px;
     border: 2px solid transparent;

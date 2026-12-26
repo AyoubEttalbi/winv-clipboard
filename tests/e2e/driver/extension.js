@@ -201,6 +201,8 @@ export default class Driver extends Extension {
         this.check('Win+V opens panel', panel.isOpen);
         await sleep(400);
         await this.shot('panel');
+        const [tw, th] = panel._cards[1].child.first_child.child.allocation.get_size();
+        this.check('thumbnail keeps the image proportions', Math.abs(tw / th - 320 / 180) < 0.03, `${tw}x${th}`);
         await this.keys(SUPER, V);
         this.check('Win+V again closes', !panel.isOpen);
         await this.keys(SUPER, V);
