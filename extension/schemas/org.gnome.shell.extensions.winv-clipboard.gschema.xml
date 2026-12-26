@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.winv-clipboard" path="/org/gnome/shell/extensions/winv-clipboard/">
+    <key name="toggle-clipboard" type="as">
+      <default>['&lt;Super&gt;v']</default>
+      <summary>Shortcut that opens the clipboard history</summary>
+    </key>
+    <key name="max-items" type="i">
+      <range min="0" max="100000"/>
+      <default>0</default>
+      <summary>Unpinned entries to keep, 0 for no limit</summary>
+    </key>
+    <key name="max-item-mb" type="i">
+      <range min="1" max="128"/>
+      <default>16</default>
+      <summary>Largest entry to keep, in MB</summary>
+    </key>
+  </schema>
+</schemalist>

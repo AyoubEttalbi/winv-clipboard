@@ -1,0 +1,8 @@
+{
+  "uuid": "winv-clipboard@local",
+  "name": "Win+V Clipboard",
+  "description": "Windows 11 style clipboard history: text and images, pinning, and paste on click.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.winv-clipboard",
+  "version-name": "1.0"
+}

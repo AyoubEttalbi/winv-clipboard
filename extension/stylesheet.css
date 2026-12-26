@@ -1,0 +1,38 @@
+.winv-panel {
+    width: 360px;
+    height: 460px;
+    background-color: #202020;
+    border: 1px solid #3d3d3d;
+    border-radius: 9px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    color: #ffffff;
+}
+.winv-header { padding: 12px 14px 8px 16px; }
+.winv-title { font-size: 11pt; font-weight: bold; }
+.winv-clear {
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 10pt;
+    background-color: #333333;
+    color: #ffffff;
+}
+.winv-clear:hover, .winv-clear:focus { background-color: #454545; }
+.winv-list { spacing: 6px; padding: 4px 14px 14px 14px; }
+.winv-card {
+    min-height: 64px;
+    padding: 8px 6px 8px 12px;
+    border-radius: 6px;
+    border: 2px solid transparent;
+    background-color: #2d2d2d;
+    color: #ffffff;
+    text-align: left;
+}
+.winv-card:hover { background-color: #383838; }
+.winv-card:focus { border-color: #e95420; }
+.winv-text { font-size: 10.5pt; font-weight: normal; max-height: 84px; }
+.winv-actions { spacing: 4px; padding-left: 6px; }
+.winv-action { padding: 6px; border-radius: 5px; color: #c8c8c8; }
+.winv-action:hover, .winv-action:focus { background-color: #505050; color: #ffffff; }
+.winv-pinned .winv-action:last-child { color: #ff8a5c; }
+.winv-icon { icon-size: 15px; }
+.winv-empty { padding: 120px 24px; text-align: center; color: #b5b5b5; font-size: 10.5pt; }
